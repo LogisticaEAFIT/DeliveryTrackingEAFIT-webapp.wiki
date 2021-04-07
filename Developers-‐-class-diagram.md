@@ -1,0 +1,1 @@
+The next image represents the class diagram of the DeliveryTrackingEAFIT-webapp application.
